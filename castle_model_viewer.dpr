@@ -55,7 +55,7 @@ program castle_model_viewer;
 
 uses SysUtils, Math, Classes,
   { CGE units }
-  CastleUtils, CastleVectors, CastleBoxes, CastleClassUtils,
+  CastleUtils, CastleVectors, CastleBoxes, CastleClassUtils, CastleRectangles,
   CastleTriangles, CastleApplicationProperties, CastleParameters, CastleCameras,
   CastleOpenDocument, CastleConfig, CastleStringUtils, CastleFilesUtils,
   CastleTimeUtils, CastleLog, DateUtils, CastleFrustum,
@@ -3742,6 +3742,10 @@ begin
   ToolbarBackground := UiOwner.FindRequiredComponent('ToolbarBackground') as TCastleImageControl;
   ToolbarBackground.Image := Panel;
   ToolbarBackground.OwnsImage := false;
+  { Same reason as for engine's tiPanel: 1 pixel border
+    make this look good even with ancient OpenGL without GL_CLAMP_TO_EDGE.
+    See engine code for a detailed explanation of this. }
+  ToolbarBackground.Region := FloatRectangle(1, 1, Panel.Width - 2, Panel.Height - 2);
 
   if SceneWarnings <> nil then
     UpdateButtonWarnings
