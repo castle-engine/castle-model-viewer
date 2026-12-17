@@ -2956,14 +2956,6 @@ begin
     3500: with Scene do ShadowMaps := not ShadowMaps;
     3510..3519: Scene.RenderOptions.ShadowSampling :=
       TShadowSampling(Ord(MenuItem.IntData) - 3510);
-    3530:
-      begin
-        C := Scene.ShadowMapsDefaultSize;
-        if MessageInputQueryCardinal(Window, 'Input default shadow map size :' + NL + '(should be a power of 2)', C) then
-        begin
-          Scene.ShadowMapsDefaultSize := C;
-        end;
-      end;
 
     36: RemoveSelectedShape;
     37: RemoveSelectedFace;
@@ -3387,8 +3379,6 @@ begin
       M2.Append(TMenuSeparator.Create);
       M2.AppendRadioGroup(ShadowSamplingNames, 3510,
         Ord(Scene.RenderOptions.ShadowSampling), true);
-      M2.Append(TMenuSeparator.Create);
-      M2.Append(TMenuItem.Create('Set Default Shadow Map Size ...', 3530));
       M.Append(M2);
     M2 := TMenu.Create('Shadow Volumes');
       M2.Append(TMenuItemChecked.Create('Enable (Requires Light With shadowVolumesMain)', 750,
