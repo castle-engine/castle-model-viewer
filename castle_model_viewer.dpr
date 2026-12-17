@@ -2931,8 +2931,6 @@ procedure TEventsHandler.MenuClick(const MenuItem: TMenuItem);
       Scene.RenderOptions.MaxLightsPerShape := L;
   end;
 
-var
-  C: Cardinal;
 begin
   case MenuItem.IntData of
     10: ClickButtonOpen(nil);
