@@ -97,4 +97,24 @@ Transform {
   # }
 }
 
+DEF OB_Lamp_001 Transform {
+	translation 1.3575999736785889 31.550497055053711 11.616179466247559
+	rotation 0.30552300810813904 0.45145899057388306 0.83835601806640625 2.1094539165496826
+	scale 1 1 0.99999898672103882
+	children DEF Lamp_001 SpotLight {
+    global TRUE
+    projectionNear 8
+    projectionFar 31
+    defaultShadowMap GeneratedShadowMap {
+      update "ALWAYS"
+      size 1024
+    }
+    radius 232.98139953613281
+    intensity 0.57142859697341919
+    beamWidth 0.48432889580726624
+    cutOffAngle 0.629627525806427
+    shadows TRUE
+  }
+}
+
 Inline { url "castle_with_trees_processed.x3dv" }

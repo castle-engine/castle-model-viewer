@@ -4,13 +4,12 @@ You can open with castle-model-viewer
 (https://castle-engine.io/castle-model-viewer) every X3D and VRML file here.
 To see the final scene open castle_with_trees_final.x3dv.
 
-You can edit with Blender castle_with_trees.blend scene,
-then export it to castle_with_trees.wrl
-(note: we used to have our exporter from
-https://castle-engine.io/blender , TODO: we should update workflow to glTF),
-then run "make" (this makes castle_with_trees_processed.x3dv from
-castle_with_trees.wrl). This way you can design most important stuff
-(including lights positions) in Blender.
+castle_with_trees_processed.x3dv was obtained by
+exporting Blender's castle_with_trees.blend to VRML,
+then precessed with Pascal code, then by hand.
+TODO: This workflow doesn't exist now, with latest Blender and CGE.
+Upgrade to use glTF for castle_with_trees.gltf (and keep light source
+hand-crafted in xxx_final.x3dv).
 
 ------------------------------------------------------------------------------
 Credits:

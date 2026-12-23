@@ -26,19 +26,6 @@ DEF OB_Plane_001 Transform {
 		children [
 			Shape {
 				appearance Appearance {
-					receiveShadows DEF Lamp_001 SpotLight {
-						global TRUE
-						projectionNear 8
-						projectionFar 31
-						defaultShadowMap GeneratedShadowMap {
-							update "ALWAYS"
-							size 1024
-						}
-						radius 232.98139953613281
-						intensity 0.57142859697341919
-						beamWidth 0.48432889580726624
-						cutOffAngle 0.629627525806427
-					}
 					material DEF MA_MatStreet Material {
 						diffuseColor 0.2800000011920929 0.2800000011920929 0.2800000011920929
 						ambientIntensity 0.16666670143604279
@@ -459,7 +446,6 @@ DEF OB_Plane_001 Transform {
 			}
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_MatSidewalk Material {
 						diffuseColor 0.074755601584911346 0.97674292325973511 0.10575710237026215
 						ambientIntensity 0.16666670143604279
@@ -482,7 +468,6 @@ DEF OB_oak_007 Transform {
 		children [
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_Material Material {
 						ambientIntensity 0.16666670143604279
 						specularColor 0.4012008011341095 0.4012008011341095 0.4012008011341095
@@ -735,7 +720,6 @@ DEF OB_oak_007 Transform {
 			}
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_oakstamm_001 Material {
 						ambientIntensity 0.16666670143604279
 						specularColor 0.20080080628395081 0.20080080628395081 0.20080080628395081
@@ -2850,7 +2834,6 @@ DEF OB_oak_007 Transform {
 			}
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_oakblaetter_001 Material {
 						ambientIntensity 0.16666670143604279
 						specularColor 0.20080080628395081 0.20080080628395081 0.20080080628395081
@@ -3893,12 +3876,6 @@ DEF OB_oak_002 Transform {
 	scale 0.03265099972486496 0.03265099972486496 0.03265099972486496
 	children USE ME_oak_004
 }
-DEF OB_Lamp_001 Transform {
-	translation 1.3575999736785889 31.550497055053711 11.616179466247559
-	rotation 0.30552300810813904 0.45145899057388306 0.83835601806640625 2.1094539165496826
-	scale 1 1 0.99999898672103882
-	children USE Lamp_001
-}
 DEF OB_oak_001 Transform {
 	translation -15 25 0
 	rotation 0 0 -1 0.6981319785118103
@@ -3911,7 +3888,6 @@ DEF OB_Plane Transform {
 		children [
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material USE MA_MatStreet
 				}
 				geometry IndexedFaceSet {
@@ -4311,7 +4287,6 @@ DEF OB_Plane Transform {
 			}
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material USE MA_MatSidewalk
 					texture DEF dryleaves_jpg ImageTexture {
 						url "textures/dryleaves.jpg"
@@ -11255,7 +11230,6 @@ DEF OB_tower1_005 Transform {
 		children [
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_Brick Material {
 						ambientIntensity 0.16666670143604279
 						specularColor 0.00080079998588189483 0.00080079998588189483 0.00080079998588189483
@@ -12435,7 +12409,6 @@ DEF OB_tower1_005 Transform {
 			}
 			Shape {
 				appearance Appearance {
-					receiveShadows USE Lamp_001
 					material DEF MA_Wood Material {
 						ambientIntensity 0.16666670143604279
 						specularColor 0.00080079998588189483 0.00080079998588189483 0.00080079998588189483
@@ -12824,7 +12797,6 @@ DEF OB_wall1 Transform {
 	children DEF ME_MOD_wall1 Group {
 		children Shape {
 			appearance Appearance {
-				receiveShadows USE Lamp_001
 				material USE MA_Brick_001
 				texture USE brick_256_png
 			}
